@@ -1,10 +1,10 @@
 <div align="center">
 
-# 💎 VisionFi
+# VisionFi
 
 ### *Intelligent Budget Planner for the Modern Age*
 
-**🏆 TartanHacks 2026 — Carnegie Mellon University**
+** TartanHacks 2026 — Carnegie Mellon University**
 
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Express](https://img.shields.io/badge/Express-5.x-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com)
@@ -25,7 +25,7 @@
 
 <br/>
 
-## 🧠 What is VisionFi?
+## What is VisionFi?
 
 VisionFi is a full-stack AI-powered financial planner that brings together **budgeting, credit management, investment tracking, and personalized insights** into one beautiful dashboard. Built with a Visa-inspired design language, it empowers users to take control of their finances through intelligent automation and goal-oriented AI guidance.
 
@@ -33,7 +33,7 @@ VisionFi is a full-stack AI-powered financial planner that brings together **bud
 
 <br/>
 
-## ✨ Features
+## Features
 
 | | Feature | Description |
 |---|---------|-------------|
@@ -117,7 +117,7 @@ VisionFi was built to address the challenges posed by **three sponsor tracks** a
 
 <br/>
 
-## ⚡ Quick Start
+## Quick Start
 
 **1 ·** Clone the repo
 
@@ -149,11 +149,11 @@ DEDALUS_API_KEY=your-key-here   # optional — enables multi-model orchestration
 npm start
 ```
 
-**5 ·** Open [**localhost:3000**](http://localhost:3000) and explore 🎉
+**5 ·** Open [**localhost:3000**](http://localhost:3000) and explore 
 
 <br/>
 
-### 🔑 Demo Accounts
+### Demo Accounts
 
 | Email | Password |
 |:------|:---------|
@@ -163,7 +163,7 @@ npm start
 
 <br/>
 
-## 🏗 Architecture
+## Architecture
 
 ```
 VisionFi/
@@ -187,11 +187,11 @@ VisionFi/
 
 <br/>
 
-## 🌐 Deployment
+## Deployment
 
 The app is live on Railway:
 
-> **🔗 [https://visionfi-prod.up.railway.app](https://visionfi-prod.up.railway.app/)**
+> ** [https://visionfi-prod.up.railway.app](https://visionfi-prod.up.railway.app/)**
 
 To deploy your own instance, connect the repo to [Railway](https://railway.app) and add your environment variables (`ANTHROPIC_API_KEY`, optionally `DEDALUS_API_KEY`) in the dashboard.
 
@@ -201,7 +201,7 @@ To deploy your own instance, connect the repo to [Railway](https://railway.app) 
 
 <div align="center">
 
-**Built with ❤️ and ☕ at TartanHacks 2026**
+**Built with and at TartanHacks 2026**
 
 *Carnegie Mellon University · Pittsburgh, PA*
 
