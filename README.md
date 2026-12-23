@@ -13,7 +13,7 @@
 
 <br/>
 
-[ **Live Demo**](https://visionfi-prod.up.railway.app/) · [ Features](#-features) · [ Quick Start](#-quick-start) · [ Architecture](#-architecture) · [ Sponsor Tracks](#-sponsor-tracks--challenges-addressed)
+[🚀 **Live Demo**](https://visionfi-prod.up.railway.app/) · [📖 Features](#-features) · [⚡ Quick Start](#-quick-start) · [🏗 Architecture](#-architecture) · [🏅 Sponsor Tracks](#-sponsor-tracks--challenges-addressed)
 
 <br/>
 
@@ -37,27 +37,27 @@ VisionFi is a full-stack AI-powered financial planner that brings together **bud
 
 | | Feature | Description |
 |---|---------|-------------|
-|  | **Dashboard** | Net worth overview, income/expense tracking, transaction management & budget monitoring |
-|  | **Smart Shopping** | AI-powered shopping planner with deal discovery and card-matched offers |
-|  | **Subscriptions** | Usage analysis, cancellation recommendations & a guard for unused services |
-|  | **Credit & Loans** | Credit score monitoring, card management, loan tracking & spending breakdowns |
-|  | **Investments** | Stock, mutual fund & bond portfolio tracking with historical performance charts |
-|  | **Insights & Predictions** | AI-generated spending insights and cash-flow forecasting |
-|  | **Learn** | Financial literacy hub with gamified courses, quizzes, blogs & daily challenges |
-|  | **AI Chat Assistant** | Goal-oriented financial advisor powered by Claude with multi-model orchestration |
-|  | **Smart Automations** | Round-up savings, under-budget sweeps, bill reminders, spending alerts & more |
+| 📊 | **Dashboard** | Net worth overview, income/expense tracking, transaction management & budget monitoring |
+| 🛒 | **Smart Shopping** | AI-powered shopping planner with deal discovery and card-matched offers |
+| 📱 | **Subscriptions** | Usage analysis, cancellation recommendations & a guard for unused services |
+| 💳 | **Credit & Loans** | Credit score monitoring, card management, loan tracking & spending breakdowns |
+| 📈 | **Investments** | Stock, mutual fund & bond portfolio tracking with historical performance charts |
+| 💡 | **Insights & Predictions** | AI-generated spending insights and cash-flow forecasting |
+| 📖 | **Learn** | Financial literacy hub with gamified courses, quizzes, blogs & daily challenges |
+| 🤖 | **AI Chat Assistant** | Goal-oriented financial advisor powered by Claude with multi-model orchestration |
+| ⚙️ | **Smart Automations** | Round-up savings, under-budget sweeps, bill reminders, spending alerts & more |
 
 <br/>
 
 ---
 
-## Sponsor Tracks & Challenges Addressed
+## 🏅 Sponsor Tracks & Challenges Addressed
 
 VisionFi was built to address the challenges posed by **three sponsor tracks** at TartanHacks 2026. Below is how each track's problem statement maps to our solution.
 
 <br/>
 
-### Visa — *"Reimagine the Future of Payments & Financial Management"*
+### 💳 Visa — *"Reimagine the Future of Payments & Financial Management"*
 
 > **Challenge:** Build an innovative solution that improves how consumers manage, track, and optimize their financial lives — leveraging modern payment ecosystems.
 
@@ -72,7 +72,7 @@ VisionFi was built to address the challenges posed by **three sponsor tracks** a
 
 <br/>
 
-### Capital One — *"Empower Consumers with Smarter Financial Tools"*
+### 🏦 Capital One — *"Empower Consumers with Smarter Financial Tools"*
 
 > **Challenge:** Create tools that help consumers make better spending decisions, improve financial literacy, and unlock the most value from their financial products.
 
@@ -86,7 +86,7 @@ VisionFi was built to address the challenges posed by **three sponsor tracks** a
 
 <br/>
 
-### Dedalus Labs — *"Best Use of the Dedalus SDK"*
+### 🧪 Dedalus Labs — *"Best Use of the Dedalus SDK"*
 
 > **Challenge:** Demonstrate creative, impactful use of the Dedalus Labs SDK for multi-model AI orchestration — showing how routing across different LLMs can produce results no single model achieves alone.
 
@@ -104,16 +104,16 @@ VisionFi was built to address the challenges posed by **three sponsor tracks** a
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
-```mermaid
-flowchart LR
-    FE[Frontend<br/>Vanilla JS + CSS SPA] --> BE[Backend<br/>Node.js + Express 5]
-    BE --> DB[(sql.js<br/>in-memory SQLite)]
-    BE --> AI[AI Engine<br/>Anthropic Claude API]
-    AI --> ROUTE[Dedalus Labs<br/>multi-model routing]
-    BE --> DEPLOY[Railway deployment]
-```
+| Layer | Stack |
+|:---|:---|
+| Frontend | Vanilla JS · CSS (SPA) |
+| Backend | Node.js · Express 5 |
+| Database | sql.js (in-memory SQLite) |
+| AI Engine | Anthropic Claude API |
+| Routing | Dedalus Labs (multi-model) |
+| Deployment | Railway |
 
 <br/>
 
